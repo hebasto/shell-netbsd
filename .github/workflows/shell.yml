@@ -25,7 +25,7 @@ jobs:
         sync: no
         release: "9.3"
         prepare: |
-          pkg_add curl
+          /usr/sbin/pkg_add curl
         run: |
           pwd
           ls -lah
